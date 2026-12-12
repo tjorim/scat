@@ -52,6 +52,8 @@ skip = [
   # switching one at a time; allow both lines until they converge.
   { name = "windows-link" },
   { name = "windows-sys" },
+  # criterion and ignore are still on walkdir 2 while scat uses 3.
+  { name = "walkdir" },
 ]
 
 # scat-embed's HTTPS CA certificate data uses CDLA-Permissive-2.0.
